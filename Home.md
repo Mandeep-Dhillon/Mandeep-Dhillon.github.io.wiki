@@ -19,7 +19,7 @@ its my Home page
     - looking for companies to work with.
 
 - credits
-  - More info at Mandeep-Dhillon github profile
+  - More info at [Mandeep-Dhillon github profile](https://github.com/Mandeep-Dhillon)
 
 - License
     - MIT licensed here 
